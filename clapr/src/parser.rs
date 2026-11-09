@@ -2,6 +2,7 @@
 
 use crate::command::Command;
 
+#[derive(Default)]
 pub struct Parser {
     pub commands: Vec<Command>,
     // Additional fields for global settings, version info, etc.
